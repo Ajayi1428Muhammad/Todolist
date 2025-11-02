@@ -1,0 +1,115 @@
+body{
+    font-family: sans-serif;
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+div{
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 5px;
+    display: block;
+}
+h1{
+    text-align: center;
+    margin-top: 1px;
+    color: antiquewhite;
+}
+#add-task-btn{
+    width: 80px;
+    /* height: 40px; */
+    outline: none;
+    border-radius: 6px;
+    background-color: #4B0082;
+    padding: 15px ;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.4s;
+    color: white;
+}
+
+#add-task-btn:hover{
+    background-color: #3C1361;
+}
+input{
+    width: 120px;
+    height: 30px;
+    background-color: #121212;
+    border-radius: 6px;
+    padding: 15px;
+    outline: none;
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+.input-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+    .dilist {
+  padding: 20px;
+    }
+    #todo-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-radius: 10px;
+    }
+    li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    margin-bottom: 8px;
+    background-color: #121212;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+}
+
+.delete-btn{
+    background-color:#f60707 ;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.4s;
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+    margin-bottom: 1px;
+}
+.delete-btn:hover{
+    background-color:#bb1714;
+}
+.dilist{
+    border-radius: 5px;
+}
+
+.task-item{
+    display: block;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    cursor: pointer;
+}
+
+span{
+    border-radius: 6px;
+    padding: 15px;
+    color: white;
+    justify-content: center;
+    font-weight: bold;
+    display: block;
+    cursor: pointer;
+}
+.completed{
+    text-decoration: line-through;
+    font-weight: lighter;
+    background-color: #0f0e0e;
+}
